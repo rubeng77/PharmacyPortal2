@@ -5,7 +5,7 @@
 - XAMPP for Mac: 8.2.4-0
 - PHP: 8.2.4
 - Database: MariaDB 10.4.28 (MySQL)
-- Ports: Apache 80, MySQL 3306 (defaults)
+- Ports: Apache 80, MySQL 3306 
 - Project folder: `/Applications/XAMPP/xamppfiles/htdocs/PharmacyPortal2/`
 
 ### How to set up the database
