@@ -1,5 +1,3 @@
-# PharmacyPortal2
-
 # Pharmacy Portal 2.0 
 
 ## My Setup (Mac)
