@@ -1,6 +1,6 @@
 # PharmacyPortal2
 
-# Pharmacy Portal 2.0 - CIS 344 Final Project (Fall 2026)
+# Pharmacy Portal 2.0 
 
 ## My Setup (Mac)
 
